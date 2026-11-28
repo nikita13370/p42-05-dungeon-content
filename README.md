@@ -150,7 +150,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Тролль |Catalog.cs,Levels.cs |метод Troll() в классе Catalog; добавил тролля в CreateMonsters() с координатами (4, 5) |
 | 2. Большое зелье |Catalog.cs, Levels.cs |Метод LargePotion(); добавили большое зелье в CreateGoods() третьим товаром |
-| 3. Счётчик убитых монстров | | |
+| 3. Счётчик убитых монстров |Player.cs, Combat.cs, Renderer.cs |добавил свойство Kills и метод AddKill() в Player; увеличил счётчик при смерти монстра в Combat; вывел Убито в Renderer.Status() |
 
 ## Как выполнить
 
